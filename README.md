@@ -17,6 +17,7 @@ git init
 git add .
 git commit -m "Premier commit : ajout de README, index.html et style.css"
 git branch -M main
-git remote add origin https://github.com/mon-nom-utilisateur/devops-introduction-nom-prenom.git
+git remote add origin https://github.com/zangmezui10-netizen/devops-introduction-zang-mezui-reine-marie.git
+
 git push -u origin main
 ```
